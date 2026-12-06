@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Finance Tracker</string>
+
+    <string name="nav_transactions">Transakcje</string>
+    <string name="nav_categories">Kategorie</string>
+    <string name="nav_statistics">Statystyki</string>
+
+    <string name="title_new_transaction">Nowa transakcja</string>
+    <string name="title_edit_transaction">Edycja transakcji</string>
+    <string name="title_new_category">Nowa kategoria</string>
+    <string name="title_edit_category">Edycja kategorii</string>
+
+    <string name="action_back">Wstecz</string>
+    <string name="action_add_transaction">Dodaj transakcję</string>
+    <string name="action_add_category">Dodaj kategorię</string>
+    <string name="action_delete">Usuń</string>
+    <string name="action_cancel">Anuluj</string>
+    <string name="action_save">Zapisz</string>
+    <string name="action_ok">OK</string>
+    <string name="action_previous_month">Poprzedni miesiąc</string>
+    <string name="action_next_month">Następny miesiąc</string>
+    <string name="action_export_csv">Eksportuj wszystkie transakcje do CSV</string>
+
+    <string name="label_search">Szukaj</string>
+    <string name="label_income">Przychody</string>
+    <string name="label_expense">Wydatki</string>
+    <string name="label_balance">Saldo</string>
+    <string name="label_month_expenses">Wydatki w miesiącu</string>
+    <string name="filter_all">Wszystkie</string>
+
+    <string name="label_amount">Kwota (zł)</string>
+    <string name="label_category">Kategoria</string>
+    <string name="label_date_value">Data: %1$s</string>
+    <string name="label_note">Notatka (opcjonalnie)</string>
+    <string name="label_name">Nazwa</string>
+    <string name="label_monthly_limit">Miesięczny limit (zł, opcjonalnie)</string>
+    <string name="label_color">Kolor</string>
+    <string name="type_expense">Wydatek</string>
+    <string name="type_income">Przychód</string>
+
+    <string name="category_spent_with_limit">Wydano %1$s z %2$s</string>
+    <string name="category_spent_no_limit">Wydano %1$s · brak limitu</string>
+    <string name="category_income_month">W tym miesiącu: %1$s</string>
+
+    <string name="empty_transactions">Brak transakcji w tym miesiącu</string>
+    <string name="empty_expenses">Brak wydatków w tym miesiącu</string>
+    <string name="chart_description">Wykres kołowy wydatków według kategorii</string>
+
+    <string name="dialog_delete_transaction_title">Usunąć transakcję?</string>
+    <string name="dialog_delete_transaction_text">Tej operacji nie można cofnąć.</string>
+    <string name="dialog_delete_category_title">Usunąć kategorię?</string>
+    <string name="dialog_delete_category_text">Tej operacji nie można cofnąć.</string>
+
+    <string name="message_transaction_deleted">Transakcja została usunięta</string>
+    <string name="message_category_saved">Kategoria została zapisana</string>
+    <string name="message_category_deleted">Kategoria została usunięta</string>
+    <string name="message_export_done">Plik CSV został zapisany</string>
+
+    <string name="error_database">Wystąpił błąd bazy danych. Spróbuj ponownie.</string>
+    <string name="error_export">Nie udało się zapisać pliku</string>
+    <string name="error_transaction_not_found">Nie znaleziono transakcji</string>
+    <string name="error_amount_required">Podaj kwotę</string>
+    <string name="error_amount_invalid">Niepoprawna kwota. Przykład: 12,50</string>
+    <string name="error_category_required">Wybierz kategorię</string>
+    <string name="error_note_too_long">Notatka może mieć maksymalnie 100 znaków</string>
+    <string name="error_name_required">Podaj nazwę</string>
+    <string name="error_name_too_long">Nazwa może mieć maksymalnie 30 znaków</string>
+    <string name="error_name_taken">Kategoria o tej nazwie już istnieje</string>
+    <string name="error_category_used">Nie można usunąć kategorii, która ma transakcje</string>
+</resources>
